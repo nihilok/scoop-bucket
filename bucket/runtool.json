@@ -1,12 +1,12 @@
 {
-  "version": "0.8.1",
+  "version": "0.8.2",
   "description": "a.k.a. runtool: the bridge between human and AI tooling",
   "homepage": "https://github.com/nihilok/run",
   "license": "MIT",
   "architecture": {
     "64bit": {
       "url": "https://github.com/nihilok/run/releases/download/v$version/run-x86_64-pc-windows-msvc.zip",
-      "hash": "c5d75e2ea5e3fb9b483f1714385eb88a5a27dad750ecb9b62168217ed33ae42d"
+      "hash": "54cc903c5bc98e0fcb2a28fbbf93fcf27070634e06d94bfed8fa249049991214"
     }
   },
   "bin": "run.exe",
